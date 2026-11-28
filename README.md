@@ -8,7 +8,7 @@
   <img alt="Open to Summer 2027 internships" src="https://img.shields.io/badge/Open_to-Summer_2027_internships-b8e896?style=for-the-badge&labelColor=06121e">
 </p>
 
-**CS at Middle Tennessee State University.** I build machine learning and computer vision systems, from lab hardware and data pipelines down to the C and assembly underneath.
+**CS at Middle Tennessee State University.** I build machine learning and computer vision systems. I also made a really cool Spicetify theme!
 
 ## 🔬 Lab & research
 
