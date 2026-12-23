@@ -1,36 +1,36 @@
-<p align="center">
-  <img src="banner.png" alt="William Starks: ML, computer vision, systems" width="100%">
-</p>
+# William Starks
 
-<p align="center">
-  <img alt="MTSU Computer Science" src="https://img.shields.io/badge/MTSU-Computer_Science-4eb4d8?style=for-the-badge&labelColor=06121e">
-  <img alt="Focus: ML and computer vision" src="https://img.shields.io/badge/Focus-ML_%C2%B7_Computer_Vision-4eb4d8?style=for-the-badge&labelColor=06121e">
-  <img alt="Open to Summer 2027 internships" src="https://img.shields.io/badge/Open_to-Summer_2027_internships-b8e896?style=for-the-badge&labelColor=06121e">
-</p>
+I'm a CS junior at Middle Tennessee State. I do machine learning research in the AI & Robotics Lab, mostly computer vision. I also made a really cool Spicetify theme!
 
-**CS at Middle Tennessee State University.** I build machine learning and computer vision systems. I also made a really cool Spicetify theme!
+I'm looking for a Summer 2027 internship in AI/ML or research. [LinkedIn](https://linkedin.com/in/william-starks)
 
-## 🔬 Lab & research
+## I taught a bot to play Mortal Kombat X
 
-**[3DAI](https://github.com/greatroboticslab/3DAI)** · A bench scanner that captures fringe-projection 3D, four-laser light scattering and Kinect RGB-D/IR so a model can tell what an object is made of. FastAPI, PostgreSQL, OpenCV and an ESP32 laser board. 78 commits with my lab.
+[mkx-bot](https://github.com/adainstarks/mkx-bot) plays Scorpion. It reads the fight 60 times a second, picks a move with a neural network, and presses the buttons on a virtual controller. It got good mostly by learning from its own fights.
 
-**[AGAI](https://github.com/adainstarks/AGAI)** · Plant disease diagnosis with computer vision, multimodal models and retrieval-augmented reasoning. PyTorch, Hugging Face Transformers, PEFT.
+The goal was to beat me or my friend Gus. It beats both of us now.
 
-**[CMB-Bubble-Collision-Detection](https://github.com/adainstarks/CMB-Bubble-Collision-Detection)** · A deep learning pipeline that searches Planck 2018 cosmic microwave background maps for bubble-collision signatures, building on Feeney et al. PyTorch, healpy, astropy.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/mkx-dark.png">
+  <img src="images/mkx-light.png" width="720" alt="Line chart of rounds the bot won against the Very Hard CPU: 5% on December 3, 37% on December 4, 50% on December 5, 68% on December 6 and 85% on December 7.">
+</picture>
 
-## 🛠️ Projects
+## A scanner that learns what things are made of
 
-**[PioneerVFD](https://github.com/adainstarks/PioneerVFD)** · A Spicetify theme and extension that turns Spotify into a 2000s car-stereo VFD, with a live audio visualizer. 70+ stars.
+In the lab we point a projector, a Kinect and four lasers at an object and record its shape and how it scatters light. The goal is a model that can look at that and tell you the material. I work on the software that runs [the scanner](https://github.com/greatroboticslab/3DAI).
 
-**[PVFD-Linux-Helper](https://github.com/adainstarks/PVFD-Linux-Helper)** · Taps PipeWire, runs an FFT and streams the spectrum over WebSocket so that visualizer works on Linux.
+<img src="images/scanner.png" width="720" alt="The same power strip three times: a normal photo, a photo with a green laser dot on it, and a colored height map.">
 
-## ⚙️ Stack
+*A power strip: the photo, the green laser hitting it, and the height map we get out.*
 
-**Languages**<br>
-<img alt="Python" src="https://img.shields.io/badge/Python-06121e?style=flat-square&logo=python&logoColor=89e0f8"> <img alt="C" src="https://img.shields.io/badge/C-06121e?style=flat-square&logo=c&logoColor=89e0f8"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-06121e?style=flat-square&logo=cplusplus&logoColor=89e0f8"> <img alt="Assembly" src="https://img.shields.io/badge/Assembly-06121e?style=flat-square&logoColor=89e0f8"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-06121e?style=flat-square&logo=javascript&logoColor=89e0f8"> <img alt="CSS" src="https://img.shields.io/badge/CSS-06121e?style=flat-square&logo=css&logoColor=89e0f8"> <img alt="HTML" src="https://img.shields.io/badge/HTML-06121e?style=flat-square&logo=html5&logoColor=89e0f8"> <img alt="Bash" src="https://img.shields.io/badge/Bash-06121e?style=flat-square&logo=gnubash&logoColor=89e0f8"> <img alt="Luau" src="https://img.shields.io/badge/Luau-06121e?style=flat-square&logo=lua&logoColor=89e0f8"> <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-06121e?style=flat-square&logo=latex&logoColor=89e0f8">
+## Diagnosing sick strawberry plants
 
-**ML & data**<br>
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-06121e?style=flat-square&logo=pytorch&logoColor=89e0f8"> <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-06121e?style=flat-square&logo=huggingface&logoColor=89e0f8"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-06121e?style=flat-square&logo=opencv&logoColor=89e0f8"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-06121e?style=flat-square&logo=numpy&logoColor=89e0f8"> <img alt="pandas" src="https://img.shields.io/badge/pandas-06121e?style=flat-square&logo=pandas&logoColor=89e0f8"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-06121e?style=flat-square&logo=scikitlearn&logoColor=89e0f8"> <img alt="SciPy" src="https://img.shields.io/badge/SciPy-06121e?style=flat-square&logo=scipy&logoColor=89e0f8"> <img alt="Gradio" src="https://img.shields.io/badge/Gradio-06121e?style=flat-square&logo=gradio&logoColor=89e0f8"> <img alt="Weights & Biases" src="https://img.shields.io/badge/Weights_%26_Biases-06121e?style=flat-square&logo=weightsandbiases&logoColor=89e0f8"> <img alt="CUDA" src="https://img.shields.io/badge/CUDA-06121e?style=flat-square&logo=nvidia&logoColor=89e0f8">
+[This one](https://github.com/greatroboticslab/AGAI) takes a photo of a strawberry plant, works out which of seven conditions it has, and explains why in plain English. The original test set had near-copies of the training photos in it, so I built a clean one and retested everything on it. Accuracy on the clean set went from 90.2% to 96.3%.
 
-**Tools**<br>
-<img alt="Linux" src="https://img.shields.io/badge/Linux-06121e?style=flat-square&logo=linux&logoColor=89e0f8"> <img alt="Git" src="https://img.shields.io/badge/Git-06121e?style=flat-square&logo=git&logoColor=89e0f8"> <img alt="Docker" src="https://img.shields.io/badge/Docker-06121e?style=flat-square&logo=docker&logoColor=89e0f8"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-06121e?style=flat-square&logo=fastapi&logoColor=89e0f8"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-06121e?style=flat-square&logo=postgresql&logoColor=89e0f8"> <img alt="Conda" src="https://img.shields.io/badge/Conda-06121e?style=flat-square&logo=anaconda&logoColor=89e0f8"> <img alt="Logisim" src="https://img.shields.io/badge/Logisim-06121e?style=flat-square&logoColor=89e0f8">
+## Other stuff
+
+- [PioneerVFD](https://github.com/adainstarks/PioneerVFD) turns Spotify into a 2000s Pioneer car stereo. This is the really cool Spicetify theme.
+- [CMB bubble collisions](https://github.com/adainstarks/CMB-Bubble-Collision-Detection) searches maps of the early universe for signs that it bumped into another one.
+- [atc-sim](https://github.com/adainstarks/atc-sim) lands 107,500 real Atlanta flights to find out which data structure keeps up best. Class project with three classmates.
+
+Mostly Python and PyTorch, plus C++, JavaScript and SQL when the project needs it.
